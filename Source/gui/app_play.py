@@ -80,7 +80,7 @@ class PlayMixin:
             card.shake()
             self.sound.play("not_provable")
             self.backdrop.react_bad()
-            self.toast.popup("Chưa đủ bằng chứng!", "shake")
+            self.toast.popup("Hmm... chưa đủ bằng chứng đâu!", "shake")
             self.notebook.add_note(f"Chưa đủ bằng chứng để kết luận {who} là {word}.", "#7a5a1a")
             self._say(f"Chưa đủ bằng chứng: với manh mối hiện có, chưa chắc {who} là {word} "
                       f"(cũng chưa chắc điều ngược lại). Thẻ vẫn úp.", "warn")
@@ -90,7 +90,7 @@ class PlayMixin:
             self.effect.play("contradict")
             self.sound.play("thunder")
             self.backdrop.react_bad()
-            self.conan.say("Khoan đã! Kết luận này đi ngược với những gì logic đã chứng minh.", "shock")
+            self.conan.say("Khoan đã! Kết luận đó mâu thuẫn với manh mối rồi. Nhìn lại kỹ xem nào!", "shock")
             self.notebook.add_note(f"Sai hướng: manh mối hiện có cho thấy {who} KHÔNG phải {word}.", "#a3121f")
             self._say(f"Sai hướng: điều NGƯỢC LẠI mới là hệ quả bắt buộc đối với {who}. Thẻ vẫn úp.", "bad")
 
@@ -107,7 +107,7 @@ class PlayMixin:
             return
         if result is None:
             self.sound.play("not_provable")
-            self.conan.say("Hiện chưa ai bị ép buộc bởi manh mối đang có.", "shake")
+            self.conan.say("Hmm... với manh mối hiện giờ thì chưa ai bị lộ ra cả. Thử soi lại các manh mối xem sao.", "shake")
             self._say("Hint: chưa có hồ sơ nào chắc chắn với manh mối hiện có.", "warn")
             return
         self._hints_used += 1
@@ -117,7 +117,7 @@ class PlayMixin:
         self.grid.cards[cell].set_hint(True)
         if clue_ids:
             self._select_clue(clue_ids[0])
-        self.conan.say(f"Hãy chú ý {self.names[cell]} ({cell}): có thể chứng minh được ngay!", "think")
+        self.conan.say(f"Này, nhìn {self.names[cell]} ({cell}) kỹ chút đi! Có thể chứng minh được ngay đấy.", "think")
         self._say(f"Hint: {self.names[cell]} ({cell}) đang bị ép buộc bởi các manh mối đã lật. "
                   f"Tự kết luận nhé!", "ok")
         self._hint_timer.start(HINT_SHOW_MS)

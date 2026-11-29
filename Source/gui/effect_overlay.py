@@ -82,12 +82,12 @@ class EffectOverlay(QWidget):
         p.fillRect(self.rect(), QBrush(halo))
         icons.draw_villain(p, rect, alpha)
         title = QRectF(0, h * 0.1, w, h * 0.1)
-        draw_neon_text(p, title, "SUY LUẬN NGƯỢC LOGIC!",
+        draw_neon_text(p, title, "KHOAN ĐÃ! SAI HƯỚNG RỒI!",
                        make_font(theme.FONT_CLUE_TITLE, h * 0.07, True, spacing=5),
                        "#ff6b78", theme.RED_NEON, 1.0, ALIGN_CENTER, alpha)
         p.setFont(make_font(theme.FONT_DOSSIER, h * 0.03, False, True))
         p.setPen(QColor(255, 255, 255, alpha))
-        p.drawText(QRectF(0, h * 0.2, w, h * 0.05), ALIGN_CENTER, "Kết luận ngược lại mới là hệ quả bắt buộc.")
+        p.drawText(QRectF(0, h * 0.2, w, h * 0.05), ALIGN_CENTER, "Điều ngược lại mới là đáp án bắt buộc. Suy luận lại nào!")
 
     def _paint_victory(self, p: QPainter, t: float) -> None:
         w, h = float(self.width()), float(self.height())

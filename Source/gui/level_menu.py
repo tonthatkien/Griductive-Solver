@@ -33,7 +33,7 @@ from gui.progress import MAX_STARS, Progress, stars_text
 ACCENT_NEW, ACCENT_DONE, ACCENT_SEALED = "#ff3b4e", "#4aa8ff", "#ffd23c"
 DIFFICULTY_VN = {3: "TẬP SỰ", 4: "THÁM TỬ", 5: "THÁM TỬ LỪNG DANH"}
 MAP_MARGIN_X, MAP_TOP, MAP_BOTTOM = 70.0, 104.0, 168.0   # lề của vùng đặt ghim
-WELCOME = "Chọn một địa điểm trên bản đồ để bắt đầu điều tra. Sự thật chỉ có một!"
+WELCOME = "Chọn một hiện trường trên bản đồ nào! Sự thật chỉ có một!"
 
 
 class _Pin:
@@ -224,7 +224,7 @@ class LevelMenu(QWidget):
                            f"Phá lại để lấy đủ 3 sao nhé!", "happy")
         else:
             self.conan.say(f"{lv.place}. Lưới {lv.n}×{lv.n} có {lv.n * lv.n} nghi phạm. "
-                           f"Nhớ nhé: không được đoán mò!", "think")
+                           f"Nhớ nhé: không có bằng chứng thì đừng đoán mò!", "think")
 
     def _choose(self, idx: int) -> None:
         pin = self._pins[idx]

@@ -77,6 +77,7 @@ class AutoMixin:
             self._stop_auto()
             self.effect.play("contradict")
             self.sound.play("thunder")
+            self.conan.say("Chờ đã, các manh mối tự mâu thuẫn nhau! Vụ án này có gì đó không ổn.", "shock")
             self.notebook.add_note("Mâu thuẫn: các manh mối hiện có tự đá nhau, vụ án này bị lỗi.", "#a3121f")
             self._say("Mâu thuẫn: các manh mối không thể cùng đúng (puzzle lỗi).", "bad")
 

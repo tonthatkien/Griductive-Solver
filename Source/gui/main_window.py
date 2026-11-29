@@ -285,7 +285,7 @@ class MainWindow(BuildMixin, ViewMixin, PlayMixin, StageMixin, AutoMixin, QMainW
         self.radial.close_menu()
         self.backdrop.reset_mood()                          # xoá bình minh/hiệu ứng cũ khi làm lại
         self._refresh()
-        self.conan.say("Sự thật chỉ có một! Chọn một hồ sơ úp rồi kết luận, nhưng đừng đoán mò nhé.", "think")
+        self.conan.say("Sự thật chỉ có một! Chọn một hồ sơ rồi kết luận đi, nhưng đừng đoán mò đấy nhé!", "think")
         self._say("Bấm vào hồ sơ úp để kết luận. Bấm hồ sơ đã mở để soi manh mối của nó.")
         self.sound.play_music(self._track_key())
         self._update_controls()
